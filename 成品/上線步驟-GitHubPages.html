@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>上線步驟：把推薦清單放上 GitHub Pages</title>
+<style>
+  :root{--墨:#1c2126;--灰:#5b6570;--線:#dcdfe4;--底:#f7f8f9;--藍:#14539a;--綠:#1a7f37;--橘:#a8460a}
+  *{box-sizing:border-box}
+  body{margin:0;padding:0 20px 60px;font:17px/1.75 "Noto Sans TC","Microsoft JhengHei",system-ui,sans-serif;color:var(--墨);background:#fff}
+  main{max-width:780px;margin:0 auto}
+  header{padding:32px 0 16px;border-bottom:3px solid var(--墨)}
+  h1{font-size:25px;margin:0 0 6px;line-height:1.35}
+  .副{color:var(--灰);font-size:15px;margin:0}
+  h2{font-size:19px;margin:32px 0 10px;padding-bottom:6px;border-bottom:1px solid var(--線)}
+  p{margin:10px 0}
+  ol.steps{padding-left:26px;margin:10px 0}
+  ol.steps li{margin:12px 0}
+  .盒{background:var(--底);border-radius:10px;padding:14px 16px;margin:12px 0}
+  .盒 p{margin:4px 0}
+  code{background:#eef1f4;border-radius:4px;padding:1px 5px;font-size:15px;word-break:break-all}
+  .路{font-weight:700}
+  .注{font-size:14px;color:var(--灰)}
+  .警{border-left:5px solid var(--橘);background:#fffaf5;border-radius:8px;padding:12px 14px;margin:12px 0}
+  .警 b{color:var(--橘)}
+  a{color:var(--藍)}
+  @media (max-width:560px){body{padding:0 14px 48px;font-size:16px}h1{font-size:22px}h2{font-size:18px}}
+</style>
+</head>
+<body>
+<main>
+<header>
+  <h1>上線步驟：把推薦清單放上 GitHub Pages</h1>
+  <p class="副">做完這幾步，你會得到一個手機打得開的網址，再傳給同學。上傳、公開、傳訊息都由你自己按。</p>
+</header>
+
+<h2>開始前，先確認三件事</h2>
+<div class="盒">
+  <p><b>要上傳的檔：</b><span class="路">上線/推薦清單-v9/index.html</span>（只有這一個檔，圖和樣式都寫在裡面，不會連回這台電腦）</p>
+  <p><b>建議的專案名：</b><code>python-for-range-list</code>（英文、小寫、中間用減號；你要換也可以）</p>
+  <p><b>上線後的網址長這樣：</b><code>https://你的帳號.github.io/python-for-range-list/</code></p>
+</div>
+<div class="警">
+  <b>只上傳那一個 index.html。</b>不要把整個工作資料夾、也不要只拖資料夾本身拖上去。檔名一定要叫 <code>index.html</code>，而且要放在專案的最上層，首頁才打得開。
+</div>
+
+<h2>在電腦上按的步驟</h2>
+<ol class="steps">
+  <li>打開 <a href="https://github.com" target="_blank" rel="noopener">github.com</a>，登入你自己的帳號。</li>
+  <li>右上角 <b>+</b> → <b>New repository</b>。</li>
+  <li>Repository name 填 <code>python-for-range-list</code>。下面選 <b>Public</b>（免費的 GitHub Pages 要公開專案）。<b>不要</b>勾 Add a README file。按綠色 <b>Create repository</b>。</li>
+  <li>新專案頁中間有一行「uploading an existing file」，點它（或右上 <b>Add file</b> → <b>Upload files</b>）。</li>
+  <li>打開電腦上的 <span class="路">上線/推薦清單-v9</span> 資料夾，把裡面的 <code>index.html</code> 拖進虛線框。確認頁面上只出現一個 <code>index.html</code>。</li>
+  <li>拉到下面按綠色 <b>Commit changes</b>（訊息留預設就好）。</li>
+  <li>點上方的 <b>Settings</b>，左邊選 <b>Pages</b>。</li>
+  <li>Build and deployment 的 Source 選 <b>Deploy from a branch</b>；Branch 選 <b>main</b>、資料夾選 <b>/(root)</b>；按 <b>Save</b>。</li>
+  <li>等 1 到 3 分鐘，重新整理這一頁。上方會出現「Your site is live at <code>https://你的帳號.github.io/python-for-range-list/</code>」。</li>
+</ol>
+
+<h2>用自己的手機實測</h2>
+<ol class="steps">
+  <li>手機瀏覽器打開那個網址（也可以先把網址用訊息傳給自己）。</li>
+  <li>往下滑，確認：標題看得到、4 張推薦卡依序排好、表格沒有超出畫面、字不會太小。</li>
+  <li>點第 1 支的 YouTube 連結，確認開的是「Python for 迴圈教學：range(1, 8) 會數到 8 嗎？」那一支，不是別的影片。</li>
+  <li>四支的連結都點一次，確認每一支都對得上清單寫的標題與頻道。</li>
+</ol>
+
+<h2>覺得可以之後</h2>
+<ol class="steps">
+  <li>把網址貼回中控台對話區，跟我說「連結是這個」。我會登記進第七區，狀態改成已交出去。</li>
+  <li>你再把同一個網址用訊息傳給同學，請他照清單挑一支看。</li>
+  <li>同學回你之後，把他的話貼回來。我會照你定的兩件事對第 1 條：他有沒有光看解析就挑中、看完有沒有再回去找別的教學。</li>
+</ol>
+
+<h2>卡住的時候</h2>
+<div class="盒">
+  <p><b>打開網址是 404：</b>先等 3 分鐘再重整。還是不行，回專案首頁確認最上層有一個 <code>index.html</code>（不是資料夾），再到 Settings → Pages 確認 Branch 是 main、資料夾是 /(root)。</p>
+  <p><b>手機排版擠：</b>把網址和哪一段擠貼給我，我改一版再上傳。</p>
+  <p><b>以後清單更新：</b>在專案頁按 Add file → Upload files，再上傳一次新的 index.html，Commit，等 1 分鐘就換成新的。</p>
+  <p><b>誰看得到：</b>Public 專案，知道網址的人都看得到。清單裡沒有你的個人資料，只有影片標題、頻道與連結。</p>
+</div>
+
+<p class="注">這一份是給你看的操作單，不是給同學的成品。同學只會拿到那個網址。</p>
+</main>
+</body>
+</html>

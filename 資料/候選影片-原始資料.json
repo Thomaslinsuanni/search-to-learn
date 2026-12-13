@@ -1,0 +1,180 @@
+[
+  {
+    "編號": "szaAeLt_49U",
+    "網址": "https://www.youtube.com/watch?v=szaAeLt_49U",
+    "標題": "Python 流程控制：迴圈基礎，while 迴圈、for 迴圈 By 彭彭",
+    "頻道": "彭彭的課程",
+    "長度秒": 1095,
+    "上傳日": "2018-03-27T14:00:34-07:00",
+    "觀看數": 280987,
+    "章節": [],
+    "說明": "喜歡彭彭的教學影片嗎？點擊「加入」按紐取得更多會員服務哦。\n加入會員：https://www.youtube.com/channel/UCguZS-y7codLSt6vpkVdnKg/join\n\n1. while 迴圈的結構與使用\n\n2. for 迴圈的結構與使用\n2.1 搭配 range 函式使用\n\n3 迴圈範例演練\n3.1 等差級數的累加計算 1+2+3+....+10\n\n更多學習資訊，\n請到彭彭的課程網站：https://training.pada-x.com/"
+  },
+  {
+    "編號": "uTBXt6F37_s",
+    "網址": "https://www.youtube.com/watch?v=uTBXt6F37_s",
+    "標題": "Python 零基礎新手入門 #05 For Loop (迴圈)",
+    "頻道": "PAPAYA 電腦教室",
+    "長度秒": 355,
+    "上傳日": "2022-11-17T00:19:56-08:00",
+    "觀看數": 76131,
+    "章節": [
+      {
+        "標題": "For Loop 迴圈基本語法",
+        "起秒": 0
+      },
+      {
+        "標題": "break & Continue 語法",
+        "起秒": 72
+      },
+      {
+        "標題": "Nested For Loop 巢狀迴圈",
+        "起秒": 112
+      },
+      {
+        "標題": "賦值運算符",
+        "起秒": 161
+      },
+      {
+        "標題": "Range 數列語法",
+        "起秒": 232
+      },
+      {
+        "標題": "應用練習：密碼登入系統",
+        "起秒": 269
+      }
+    ],
+    "說明": "► 內容綱要\n00:00 For Loop 迴圈基本語法\n01:12 break & Continue 語法\n01:52 Nested For Loop 巢狀迴圈\n02:41 賦值運算符\n03:52 Range 數列語法\n04:29 應用練習：密碼登入系統\n\n► 範例程式碼\nhttps://tinyurl.com/22m4lzgj\n\n► Papaya 電腦教室會員專區 (加入後可觀看會員專區的影片喔)\n加入頻道會員 https://tinyurl.com/sxt3d2b\n會員專區影片目錄 https://tinyurl.com/y6mvo38a\n\n► 小額贊助 Papaya 電腦教室 ☕️\n請 Papaya 喝咖啡 https://www.buymeacoffee.com/papayaclass\nECPay https://p.ecpay.com.tw/A1B71E8\n(或是點擊螢幕下方的「超級感謝」也可以喔 😆 )\n\n#python #教學"
+  },
+  {
+    "編號": "sVl78menFtE",
+    "網址": "https://www.youtube.com/watch?v=sVl78menFtE",
+    "標題": "【Python】FOR Loop 指定次數重複動作, Range 序列 教學 (中文字幕) (可調節速度)",
+    "頻道": "Dex IT Flipped Classroom",
+    "長度秒": 597,
+    "上傳日": "2022-03-13T09:07:55-07:00",
+    "觀看數": 5145,
+    "章節": [],
+    "說明": "2026 HKDSE ICT Programming Syllabus 中三課程 清Concept \nPython Programming FOR Loop, Range 序列\nApply control structures in a solution (Iteration) 在解決方案中應用控制結構 (迭代)\n\n納入 2025 DSE ICT 的 新課程\n回應 「資訊及通訊科技」課程及評估指引 (中四至中六) 二零二一年 \n(於2022/23學年的中四實施並在2025年及以後的香港中學文憑考試生效) \n\nCompulsory 核心部分 第 25 頁的部分內容 \n程式開發 -- 了解並使用迭代（不需要嵌套循環）構造來編寫程式\nhttps://www.edb.gov.hk/attachment/tc/curriculum-development/kla/technology-edu/curriculum-doc/ICT_C&A%20Guide_c_final.pdf#page=33\n\nElective C 選修選項 C. 算法與程式編寫 第 40 頁的部分內容 \n方案設計和實施 -- 在解決方案中應用控制結構 迭代已於必修部分曾作介紹，嵌套循環是必需的\nhttps://www.edb.gov.hk/attachment/tc/curriculum-development/kla/technology-edu/curriculum-doc/ICT_C&A%20Guide_c_final.pdf#page=48\n\n#ictnotes #ictdse #ict懶人包 #ict雞精 #教學新常態 #翻轉教學\n\n本影片建基於前設介紹，如 未觀看 / 想重溫 可到 👇🏻： \n【Python】 Input Output (input(), print()), Variables, Data Types, 輸出輸入 變量 數據類型 教學 https://youtu.be/2vqaUEqdUSE\n【Python】超詳盡講解 Format Specification Mini-Language 輸出格式規格迷你語言 教學\nhttps://youtu.be/F6_qFeYB6hw\n【Python】+ - * / // % ** 你全都懂嗎？Arithmetic Operators and Expressions 算術運算符及算式 教學 https://youtu.be/tqH_S3SQzS4\n【Python】新手注意！ Indentation 縮排 不容有錯！ If-Else 條件句 Ternary Operators 三元條件運算符 教學 https://youtu.be/tyEoBpnLifM\n\n🏃‍ 本頻道影片以扼要講述為本 🐇 如果覺得語速太快，或需時消化，可以嘗試：\n1. 🐌 調節影片至合適的速度，例如0.75x倍速\n2. ⏸️ 暫停影片，⏪ 返回再播放\n🏋 更鼓勵大家跟隨短片中示範進行測試，從實淺中自主學習！感謝各位觀眾支持！😁\n\n如果大家喜歡 Dex IT Flipped Classroom ，記得Like👍🏻、訂閱📧，和分享👨‍👩‍👧‍👧給你的朋友啊！順手按下訂閱旁的鈴鐘🔔，可以第一時間收到我的新影片🎞發佈通知🔔\n\nVisual Studio Code 官方網站\nhttps://code.visualstudio.com/\n\nPython 官方網站\nhttps://www.python.org/\n\n💣DON'T CLICK ME! 咪亂撳! http://bit.ly/d0ntcl1ckme\n\nHKDSE DSE ICT Programming FlippedClassroom Chinese Cantonese #香港Youtuber 粵語 廣東話 中文字幕 \n*概念上可能幫到手\n*純屬概念分享\n*歡迎交流\n\nThis is a non-sponsored video. 此影片並非廣告。\n\n本影片採用以下工具進行示範\nVisual Studio Code\nPython 3.10.2 64-bit\nWindows 10 \n\n拍攝工具\nLogitech BRIO\nRode Wireless Go II\nScreencast-O-Matic 2.3\n\n製作軟件 \nAdobe Premiere Pro 2022\nAmplify Music Launchpad \nSubtitle Edit 3.5"
+  },
+  {
+    "編號": "QEjfneKMM7E",
+    "網址": "https://www.youtube.com/watch?v=QEjfneKMM7E",
+    "標題": "Python 入門 EP6 - For 迴圈, While 迴圈怎麼用？| 把電腦變成你的工人，自動化處理所有的事情！",
+    "頻道": "Re:code - 從零開始摳",
+    "長度秒": 1002,
+    "上傳日": "2023-01-26T14:15:00-08:00",
+    "觀看數": 3005,
+    "章節": [
+      {
+        "標題": "開頭",
+        "起秒": 0
+      },
+      {
+        "標題": "For 迴圈",
+        "起秒": 50
+      },
+      {
+        "標題": "Continue 跳過本次迴圈",
+        "起秒": 120
+      },
+      {
+        "標題": "Break 中斷迴圈",
+        "起秒": 150
+      },
+      {
+        "標題": "For-else",
+        "起秒": 180
+      },
+      {
+        "標題": "Range 幫你計數",
+        "起秒": 230
+      },
+      {
+        "標題": "陣列中的 For",
+        "起秒": 314
+      },
+      {
+        "標題": "For 迴圈應用：實際例子",
+        "起秒": 423
+      },
+      {
+        "標題": "zip 函式",
+        "起秒": 516
+      },
+      {
+        "標題": "enumerate 函式",
+        "起秒": 590
+      },
+      {
+        "標題": "巢狀迴圈：9x9 乘法表",
+        "起秒": 675
+      },
+      {
+        "標題": "程式複雜度: O(n)",
+        "起秒": 775
+      },
+      {
+        "標題": "While 迴圈 (while loop)",
+        "起秒": 836
+      },
+      {
+        "標題": "無窮迴圈",
+        "起秒": 860
+      },
+      {
+        "標題": "無窮迴圈的應用",
+        "起秒": 930
+      },
+      {
+        "標題": "結尾",
+        "起秒": 990
+      }
+    ],
+    "說明": "內容概要：\n0:00 開頭\n0:50 For 迴圈\n2:00 Continue 跳過本次迴圈\n2:30 Break 中斷迴圈\n3:00 For-else\n3:50 Range 幫你計數\n5:14 陣列中的 For\n7:03 For 迴圈應用：實際例子\n8:36 zip 函式\n9:50 enumerate 函式\n11:15 巢狀迴圈：9x9 乘法表\n12:55 程式複雜度: O(n)\n13:56 While 迴圈 (while loop)\n14:20 無窮迴圈\n15:30 無窮迴圈的應用\n16:30 結尾\n\n這支影片是 Python 入門的第六支影片，學了 if-else 判斷式、函式定義，這集介紹最後一塊拼圖，那就是讓程式一直跑下去的 “迴圈”。這支影片會介紹迴圈是如何使用的，要怎麼一直拿資料出來，無窮迴圈的使用時機為何？\n\n那希望我的影片，新手可以吸收，老手也有能從裡面學到些什麼東西\n\n如果看完這部影片對你有所幫助，希望你可以幫忙：\n1. 訂閱我的頻道\n2. 給這部影片點讚\n3. 如果你覺得有趣，也希望你可以分享出去\n4. 有什麼問題或希望我做影片的，歡迎留言給我， 我一定盡量回覆\n\n#從零開始Code #從0開始摳 #從0開始code #從零開始摳 #python #教學 #教學系列 #自學 #程式語言 #程式設計 #程式開發 #縮排 #程式複雜度 #優化 #forloop #whileloop #for迴圈 #while迴圈 #continue #break  #complexity  #indentation  #pythonprogramming #vscode\n\nMusic resource:\n1.https://freesound.org/people/juskiddink/sounds/140867/\n2.https://freesound.org/people/Migfus20/sounds/559832/\n3.https://freesound.org/people/greenvwbeetle/sounds/244654/"
+  },
+  {
+    "編號": "UimnWN_VudI",
+    "網址": "https://www.youtube.com/watch?v=UimnWN_VudI",
+    "標題": "【Python】 range 簡易拆解！掌握 for loop 迴圈的迭代關鍵 初學者適用 教學 (DEXPRESS 可調節速度)",
+    "頻道": "Dex IT Flipped Classroom",
+    "長度秒": 86,
+    "上傳日": "2025-09-10T07:00:52-07:00",
+    "觀看數": 924,
+    "章節": [],
+    "說明": "#python #range #forloop #ictnotes #ictdse #ict懶人包 #ict雞精 #教學新常態 #翻轉教學\n\n🏃‍ 本頻道影片以扼要講述為本 🐇 如果覺得語速太快，或需時消化，可以嘗試：\n1. 🐌 調節影片至合適的速度，例如0.75x倍速\n2. ⏸️ 暫停影片，⏪ 返回再播放\n🏋 更鼓勵大家跟隨短片中示範進行測試，從實淺中自主學習！感謝各位觀眾支持！😁\n\n如果大家喜歡 Dex IT Flipped Classroom ，記得Like👍🏻、訂閱📧，和分享👨‍👩‍👧‍👧給你的朋友啊！順手按下訂閱旁的鈴鐘🔔，可以第一時間收到我的新影片🎞發佈通知🔔\n\n💣DON'T CLICK ME! 咪亂撳! http://bit.ly/d0ntcl1ckme\n\nHKDSE DSE ICT Database FlippedClassroom Chinese Cantonese #香港Youtuber 粵語 廣東話 中文字幕 \n*概念上可能幫到手\n*純屬概念分享\n*歡迎交流\n\nThis is a non-sponsored video. 此影片並非廣告。\n\n本影片採用 Visual Studio Code 進行示範\n\n拍攝工具\nRode Wireless Go II\nScreencast-O-Matic 2.3\n\n製作軟件 \nAdobe Premiere Pro 2025\nAmplify Music Launchpad \nSubtitle Edit 3.5"
+  },
+  {
+    "編號": "mecbdactbAQ",
+    "網址": "https://www.youtube.com/watch?v=mecbdactbAQ",
+    "標題": "【 Python 】輕鬆學 for 迴圈",
+    "頻道": "CodeShiba 程式柴",
+    "長度秒": 306,
+    "上傳日": "2023-07-10T10:43:02-07:00",
+    "觀看數": 19558,
+    "章節": [],
+    "說明": "喜歡我的影片，請花兩秒鐘幫我按一下影片讚，支持我繼續創作😃\n訂閱以獲得最新教學影片：https://bit.ly/codeshiba 🔥\n\n推薦觀看：\n初學者 Python 6 小時教學 https://youtu.be/lvH4-4iYjgs"
+  },
+  {
+    "編號": "e1ZxG5defcc",
+    "網址": "https://www.youtube.com/watch?v=e1ZxG5defcc",
+    "標題": "Python 教學 廣東話 (7)－for loop 迴圈",
+    "頻道": "AI爸爸@after6labs",
+    "長度秒": 452,
+    "上傳日": "2023-06-08T08:17:21-07:00",
+    "觀看數": 2588,
+    "章節": [],
+    "說明": "Python 教學 第七集，介紹Python中的for loop 迴圈。\n\n在Python程式語言中，for loop 迴圈是一種用於重複執行特定程式碼區塊的結構，直到滿足給定的條件。它主要用於遍歷序列（例如列表、元組、字典、集合或字符串）中的元素。"
+  },
+  {
+    "編號": "TTE5PzUjIBc",
+    "網址": "https://www.youtube.com/watch?v=TTE5PzUjIBc",
+    "標題": "Python Continue與break：2種方法跳出迴圈結束程式",
+    "頻道": "贊贊小屋",
+    "長度秒": 619,
+    "上傳日": "2022-02-28T04:54:19-08:00",
+    "觀看數": 694,
+    "章節": [],
+    "說明": "Python Continue與break是基本應該學習的流程控制語句，尤其在有需要跳出迴圈結束程式的時候一定會用到，本文以輸入資料為範例，介紹如何設計這2種靈活的用法。\n\n本影片說明文章：\nhttps://zanzan.tw/archives/15300\n\nPython教學播放清單：\nhttps://www.youtube.com/playlist?list=PLBZoOyc8XCpHo5Ppq-fV2TmSau3tlvuaq\n\n贊贊小屋Python教學中心：\nhttps://zanzan.tw/python \n\n學會計、學Excel VBA、學習AI工具 ： \nhttps://zanzan.tw/line"
+  }
+]

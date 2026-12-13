@@ -1,0 +1,416 @@
+[
+  {
+    "編號": "EQB36AjSCDk",
+    "網址": "https://www.youtube.com/watch?v=EQB36AjSCDk",
+    "標題": "Python for 迴圈教學：range(1, 8) 會數到 8 嗎？range、enumerate、兩層迴圈｜AI 時代的 Python 零基礎課 1-11",
+    "頻道": "不會寫程式 plusForm",
+    "長度秒": 967,
+    "上傳日": "2026-12-02T15:08:01-08:00",
+    "觀看數": 27,
+    "章節": [
+      {
+        "標題": "這一課要解決的問題：把一串數字一個一個拿出來",
+        "起秒": 0
+      },
+      {
+        "標題": "前情提要",
+        "起秒": 51
+      },
+      {
+        "標題": "第①圈 for 和 range：range(1, 10, 3) 印出什麼",
+        "起秒": 84
+      },
+      {
+        "標題": "第①圈 一週七天的花費：累加、計數、找最大值",
+        "起秒": 204
+      },
+      {
+        "標題": "第①圈 enumerate 編號、兩層迴圈",
+        "起秒": 361
+      },
+      {
+        "標題": "第②圈 家教出題：這個迴圈印幾行",
+        "起秒": 539
+      },
+      {
+        "標題": "第③圈 先寫下答案，再驗收預算表",
+        "起秒": 711
+      },
+      {
+        "標題": "作業",
+        "起秒": 891
+      },
+      {
+        "標題": "技能樹與下一課",
+        "起秒": 927
+      }
+    ],
+    "說明": "Python for 迴圈教學：range(1, 8) 會數到 8 嗎？這一課學 Python 的 for 迴圈：從一串東西裡一個一個拿出來，每拿一個做一次。range 從開始那個數算起，到結束那個數之前就停，結束那個數不算；第三個數是每次加多少。接著用一週七天的花費練累加、算超過預算的天數、自己寫找最大值，用 enumerate 替每一天編號，最後看兩層迴圈：外層跑一次，內層跑完一整圈。第②圈請 AI 家教出「這個迴圈印幾行」的追蹤題，先在紙上追再對答案；家教說熊的第三題錯了，它說得對嗎？第③圈先照需求卡寫下預算表應該有幾列、第 3 天晚餐那格是多少，再用這兩件事驗收 AI 寫的預算表：只看列數，為什麼有一個壞版本溜過去？影片裡都先猜再看。\n\n這一課的網頁版（重點、思考站題目、作業）：https://lzrong0203.github.io/plusform-course/1-11/\n\n影片裡有七個思考站：出現「思考站」或「換你做」的時候可以按暫停，想好、做完再回來看答案。\n\n章節\n0:00 這一課要解決的問題：把一串數字一個一個拿出來\n0:51 前情提要\n1:24 第①圈 for 和 range：range(1, 10, 3) 印出什麼\n3:24 第①圈 一週七天的花費：累加、計數、找最大值\n6:01 第①圈 enumerate 編號、兩層迴圈\n8:59 第②圈 家教出題：這個迴圈印幾行\n11:51 第③圈 先寫下答案，再驗收預算表\n14:51 作業\n15:27 技能樹與下一課\n\n開始前：在課程資料夾打 git pull，再打 uv run check.py start 1-11，把作業複製到帳本的 lessons/1-11。第一次看這門課：課程資料夾和帳本在 0-5 到 0-7 建好（從 0-1 課程導覽開始看最完整）。\n\n作業（大約 50 分鐘，完整步驟在課程資料夾的 lessons/1-11/README.md）\n一、第①圈：range.txt 先不要跑，用眼睛追 4 題；week.py 算一週一共多少、超過預算 150 元的天數、最多的一天（自己寫，不要用 max；check 會把 week 換成別的七個數字再跑一次）；number.py 用 enumerate 從第 1 天開始編號；table.py 印 7 天 × 3 餐的預算表；parsons.py 是拼圖：五行被打亂了，只能搬動和縮排，排回去要印出第 1 餐到第 9 餐。\n二、第②圈：請家教出三題「這個迴圈印幾行」、先不要給答案，在紙上追完再貼回去，記在 tutor.md（自評）；trace_quiz.txt 三題。\n三、第③圈：facts.txt 先別跑程式，寫下預算表應該有幾列、第 3 天晚餐那格是多少，三個壞版本都要抓到。\n做完回到課程資料夾打 uv run check.py 1-11。\n\n重點小抄：for 名字 in 一串東西: 下一行往右縮四格，一個一個拿、每拿一個做一次。range(5) 是 0 到 4；range(1, 8) 是 1 到 7；第三個數是每次加多少。累加：先放一個起點，每一圈加上去；寫完先自己算出應該是多少，再跟印出來的比。enumerate 每一圈給編號和那一個數。兩層迴圈：內層跑完一整圈，外層才往下一個。驗收前先寫下應該是多少，再跑程式比。range(1, 10, 3) 印出哪幾個數、total 放進迴圈裡印出多少、enumerate 的第一行印什麼、家教出的第三題印幾行、第 3 天晚餐那格是多少，影片裡都先猜再看。\n\n課程資料夾：https://github.com/lzrong0203/plusform-course\n補充（影片裡家教出題的完整對話、Python 官方文件原文、range 和 enumerate 的細節、for 跟 while、拼圖怎麼做、第③圈四個版本印出什麼）：https://github.com/lzrong0203/plusform-course/blob/main/lessons/1-11/%E8%A3%9C%E5%85%85.md\nWindows 的同學：指令在 Git Bash 照打（安裝見 0-W），⌘ 換成 Ctrl。\n上一課：1-10 while 迴圈\n下一課：1-12 Lv1 上關卡：帳本 v0.1 https://youtu.be/dRT8cZ4z7Yw\n從頭開始：0-1 課程導覽（課程資料夾和帳本在 0-5 到 0-7 建）\n\n依據：Python 3.13 官方文件（官方教學 4.2 for、4.3 range()、5.6 迴圈技巧、內建函式 enumerate、max）。影片裡的輸出都是用 Python 3.13 實際跑出來的。\n\nClaude 網頁版的畫面是用示範帳號（模型 Sonnet 5.5）在 2026-11-15 實際錄的，AI 的回答沒有改過，每次問會不一樣；VS Code 和終端機畫面是在練習用的資料夾（示範帳號 bear）實錄。勘誤放在置頂留言。\n\n本片腳本、畫面與配樂由 AI 協助製作，配音為 AI 語音。plan.py 的正確版和三個壞版本是課程準備的示意，熊和果凍兔的程式與作答是情境重現。PyPy 熊與果凍兔的原作經授權使用，扁平版角色、白海豹與機器人經 AI 協助繪製。\n\n#Python入門 #for迴圈 #程式課"
+  },
+  {
+    "編號": "1_1LeK-MGEE",
+    "網址": "https://www.youtube.com/watch?v=1_1LeK-MGEE",
+    "標題": "Python 迴圈與 range 函數完全指南",
+    "頻道": "微課播 SlideCast",
+    "長度秒": 424,
+    "上傳日": "2026-11-19T16:01:52-08:00",
+    "觀看數": 0,
+    "章節": [
+      {
+        "標題": "Python 迴圈精華指南",
+        "起秒": 0
+      },
+      {
+        "標題": "迴圈三大支柱",
+        "起秒": 27
+      },
+      {
+        "標題": "for 迴圈解構",
+        "起秒": 65
+      },
+      {
+        "標題": "四步寫出 for 迴圈",
+        "起秒": 98
+      },
+      {
+        "標題": "for 迴圈實作範例",
+        "起秒": 135
+      },
+      {
+        "標題": "for 與 while 關聯",
+        "起秒": 169
+      },
+      {
+        "標題": "while 迴圈四要素",
+        "起秒": 203
+      },
+      {
+        "標題": "while 執行流程",
+        "起秒": 240
+      },
+      {
+        "標題": "range 參數拆解",
+        "起秒": 279
+      },
+      {
+        "標題": "range 三層參數",
+        "起秒": 315
+      },
+      {
+        "標題": "常見迭代需求比較",
+        "起秒": 350
+      },
+      {
+        "標題": "選擇正確迴圈",
+        "起秒": 384
+      }
+    ],
+    "說明": "Python的for 迴圈、while 迴圈與 range() 函數\\r\n\\r\n📌 影片章節：\\r\n00:00 Python 迴圈精華指南\\r\n00:27 迴圈三大支柱\\r\n01:05 for 迴圈解構\\r\n01:38 四步寫出 for 迴圈\\r\n02:15 for 迴圈實作範例\\r\n02:49 for 與 while 關聯\\r\n03:23 while 迴圈四要素\\r\n04:00 while 執行流程\\r\n04:39 range 參數拆解\\r\n05:15 range 三層參數\\r\n05:50 常見迭代需求比較\\r\n06:24 選擇正確迴圈\\r\n\\r\n🔗 互動完整版（含同步逐字稿與多語系切換）：https://slidecast.ahan.net/watch/64p8xn63gy\\r\n\\r\n━━━━━━━━━━━━━━━━━━━━\\r\n🎓 關於「微課播 SlideCast」\\r\n把複雜的 AI、數理、程式與商業知識，拆解成 3～5 分鐘一看就懂的動態視覺微課。\\r\n🌐 探索更多互動課程與完整專題：https://slidecast.ahan.net/gallery\\r\n📘 新手 5 分鐘上手指南：https://slidecast.ahan.net/guide\\r\n🔔 喜歡這支微課的話，歡迎按讚、訂閱並開啟小鈴鐺！\\r\nAbout SlideCast\\r\nTurning complex topics in AI, math, coding, and business into crisp 3–5 minute visual micro-courses.\\r\n🌐 Explore interactive courses, transcripts & quizzes: https://slidecast.ahan.net/gallery\\r\n🔔 Like, subscribe, and hit the bell for more bite-sized visual lessons!\\r\n#微課播 #SlideCast #AI教學 #線上微課 #知識視覺化 #MicroLearning"
+  },
+  {
+    "編號": "PEtkXmHiKVc",
+    "網址": "https://www.youtube.com/watch?v=PEtkXmHiKVc",
+    "標題": "for 迴圈、range、巢狀迴圈：九九乘法表｜Python 零基礎完整教學 第 8 章",
+    "頻道": "Coding Cookie",
+    "長度秒": 679,
+    "上傳日": "2026-11-27T07:40:38-08:00",
+    "觀看數": 19,
+    "章節": [
+      {
+        "標題": "這章要做出什麼",
+        "起秒": 0
+      },
+      {
+        "標題": "for：重複固定的次數",
+        "起秒": 19
+      },
+      {
+        "標題": "range 的三種寫法",
+        "起秒": 90
+      },
+      {
+        "標題": "累加：迴圈裡還是迴圈外",
+        "起秒": 165
+      },
+      {
+        "標題": "走訪字串",
+        "起秒": 221
+      },
+      {
+        "標題": "continue：跳過這一次",
+        "起秒": 276
+      },
+      {
+        "標題": "break：整個結束",
+        "起秒": 303
+      },
+      {
+        "標題": "實作：考試倒數計時器",
+        "起秒": 399
+      },
+      {
+        "標題": "巢狀迴圈：座位表",
+        "起秒": 446
+      },
+      {
+        "標題": "實作：九九乘法表",
+        "起秒": 506
+      },
+      {
+        "標題": "實作：印出三角形",
+        "起秒": 552
+      },
+      {
+        "標題": "暫停練習：倒三角形",
+        "起秒": 605
+      },
+      {
+        "標題": "本章重點",
+        "起秒": 644
+      }
+    ],
+    "說明": "Python 零基礎完整教學第 8 章：次數固定的重複。\nfor 和 range、走訪字串、continue 和 break、while True，以及外層跑一次內層跑一整圈的巢狀迴圈。實作考試倒數計時器、九九乘法表，和用迴圈印出三角形。\n\n📌 第一次學 Python？先照第 0 章的安裝說明，把 Python 和 VS Code 裝好：\nhttps://claude.ai/artifact/VTnvw9LuDGVJf4c81iWvM5\n\n⏱ 章節\n0:00 這章要做出什麼\n0:19 for：重複固定的次數\n1:30 range 的三種寫法\n2:45 累加：迴圈裡還是迴圈外\n3:41 走訪字串\n4:36 continue：跳過這一次\n5:03 break：整個結束\n6:39 實作：考試倒數計時器\n7:26 巢狀迴圈：座位表\n8:26 實作：九九乘法表\n9:12 實作：印出三角形\n10:05 暫停練習：倒三角形\n10:44 本章重點\n\n✅ 這章學到\n・for i in range(5): 跑 5 次，i 是 0 到 4\n・range(開始, 結尾, 間隔) 不包含結尾；往下數要寫負的間隔\n・print(x, end=\" \") 印完不換行\n・continue 跳過這一次，break 整個結束；while True 要靠 break 才出得來\n・巢狀迴圈：外層跑一次，內層就整圈跑完\n\n📚 播放清單：Python 零基礎完整教學（VS Code 實作）\nhttps://www.youtube.com/playlist?list=PLfTvwWko8aL0\n上一章：第 7 章 while 迴圈 https://youtu.be/gqaevvp4C0M\n下一章：第 9 章 list、tuple、set https://youtu.be/heW-CjSS3XU\n\n影片裡的輸出都是程式實際執行的結果。用的是 Windows、Python 3.13、VS Code。\n\n#Python #Python教學 #程式入門 #CodingCookie"
+  },
+  {
+    "編號": "yDW-qwYSJlo",
+    "網址": "https://www.youtube.com/watch?v=yDW-qwYSJlo",
+    "標題": "Python入門教學 EP7｜for迴圈",
+    "頻道": "TaiwanTeller",
+    "長度秒": 74,
+    "上傳日": "2026-04-17T04:10:37-07:00",
+    "觀看數": 6,
+    "章節": [],
+    "說明": "學會 for 迴圈、range() 函式、走訪串列，理解 Python 縮排規則和巢狀迴圈！\n\n📌 課程大綱：\n00:00 for迴圈概念\n00:11 for語法與range()\n00:24 range()三種用法\n00:33 走訪串列list\n00:46 縮排規則\n00:59 巢狀迴圈（九九乘法表）\n\n🔑 關鍵字：for迴圈、range、串列、縮排、巢狀迴圈\n\n#Python #for迴圈 #range #入門教學"
+  },
+  {
+    "編號": "hF7_UirKnvo",
+    "網址": "https://www.youtube.com/watch?v=hF7_UirKnvo",
+    "標題": "Python  入門教學 - for loop 迴圈【Py嬸的異想世界#8-1】｜ccClub",
+    "頻道": "Coding & Coworking Club, ccClub",
+    "長度秒": 1809,
+    "上傳日": "2021-12-20T05:00:31-08:00",
+    "觀看數": 10384,
+    "章節": [
+      {
+        "標題": "章節開始",
+        "起秒": 0
+      },
+      {
+        "標題": "為什麼要學迴圈",
+        "起秒": 69
+      },
+      {
+        "標題": "迴圈觀念介紹",
+        "起秒": 100
+      },
+      {
+        "標題": "如何使用 for 迴圈",
+        "起秒": 133
+      },
+      {
+        "標題": "以執行次數執行",
+        "起秒": 259
+      },
+      {
+        "標題": "以串列執行",
+        "起秒": 1268
+      },
+      {
+        "標題": "以字串執行",
+        "起秒": 1518
+      },
+      {
+        "標題": "重點整理",
+        "起秒": 1786
+      }
+    ],
+    "說明": "第八章節是一個新的內容 - 迴圈，這是 python 中一定會用到的重要觀念！主要目的是減少寫重複的程式碼，可以提升程式的效能，迴圈又分為 for 以及 while 寫法，這部影片先跟大家介紹 for 迴圈；而 while 迴圈則在下次 08-2 與大家介紹。話不多說，快來看看吧！\n________\n\n可以點擊下方的時間軸快速跳到你想了解的部分！\n00:00 章節開始\n01:09 為什麼要學迴圈\n01:40 迴圈觀念介紹\n02:13 如何使用 for 迴圈\n04:19 以執行次數執行\n21:08 以串列執行\n25:18 以字串執行\n29:46 重點整理\n________\n\n如何使用 ccClub 批改系統？\n\n訂閱頻道後申請加入 ccClub 臉書社團：https://www.facebook.com/groups/323358006213151/\n我們會在社團內提供批改系統的帳號密碼哦！\n________\n\n更多 ccClub 學習資源：\n・官網：https://www.ccclub.io/home/\n・臉書：https://www.facebook.com/ccclub.io\n・Medium：https://medium.com/ccclub"
+  },
+  {
+    "編號": "WENwbEcBLM8",
+    "網址": "https://www.youtube.com/watch?v=WENwbEcBLM8",
+    "標題": "Python for 迴圈｜批次產生編號待辦清單，搞懂 range 與縮排｜零基礎 EP05",
+    "頻道": "Nick Ai Studio",
+    "長度秒": 371,
+    "上傳日": "2026-11-07T04:00:25-08:00",
+    "觀看數": 23,
+    "章節": [
+      {
+        "標題": "待辦清單成果與 Nick Ai Studio 開場",
+        "起秒": 0
+      },
+      {
+        "標題": "for：按照串列順序，逐項處理",
+        "起秒": 34
+      },
+      {
+        "標題": "task 是這一輪的項目，不是索引",
+        "起秒": 63
+      },
+      {
+        "標題": "縮排決定：每輪一次，還是全部結束一次",
+        "起秒": 94
+      },
+      {
+        "標題": "range(3)：會拿到 0、1、2",
+        "起秒": 124
+      },
+      {
+        "標題": "想印 1、2、3，終點要寫 4",
+        "起秒": 154
+      },
+      {
+        "標題": "enumerate：編號和項目，一次取得",
+        "起秒": 181
+      },
+      {
+        "標題": "空清單：迴圈不跑，後面仍繼續",
+        "起秒": 213
+      },
+      {
+        "標題": "先分清楚：沒有縮排，還是縮排錯層",
+        "起秒": 244
+      },
+      {
+        "標題": "實作：批次產生有編號的待辦清單",
+        "起秒": 275
+      },
+      {
+        "標題": "換你做：三項勾選式待辦",
+        "起秒": 310
+      },
+      {
+        "標題": "今天記住：逐項、縮排、終點",
+        "起秒": 342
+      }
+    ],
+    "說明": "待辦清單有三件事，就要複製三次print嗎？\n這集用Python的for迴圈，讓同一段程式依序處理整份清單。\n\n跟著完成：\n・用for逐一取出串列項目，觀察迴圈變數每一輪的值\n・看懂冒號與縮排，區分「每輪執行」和「迴圈結束後執行」\n・用range產生數字，記住終點不包含在內\n・用enumerate(start=1)同時取得編號和待辦內容\n・測試空清單，確認迴圈主體不會執行\n・完成可執行的編號待辦清單\n\n工具沿用EP01的Python 3與VS Code，不需安裝額外套件。\n先解壓縮教材，用VS Code開啟資料夾，再於終端機執行：\nMac：python3 10_project.py\nWindows：py 10_project.py\n練習請先自己做，再核對practice.py與操作指南。\n\n第一集｜開發環境：https://youtu.be/HOEdpoScJGs\n上一集｜串列購物清單：https://youtu.be/rWUnokJ4_DQ\n系列：Python 零基礎實作｜Nick Ai Studio\n單元：05 for迴圈／流程控制\n下一集：while迴圈，讓輸入可以重新嘗試。\n\n章節\n00:00 待辦清單成果與 Nick Ai Studio 開場\n00:34 for：按照串列順序，逐項處理\n01:03 task 是這一輪的項目，不是索引\n01:34 縮排決定：每輪一次，還是全部結束一次\n02:04 range(3)：會拿到 0、1、2\n02:34 想印 1、2、3，終點要寫 4\n03:01 enumerate：編號和項目，一次取得\n03:33 空清單：迴圈不跑，後面仍繼續\n04:04 先分清楚：沒有縮排，還是縮排錯層\n04:35 實作：批次產生有編號的待辦清單\n05:10 換你做：三項勾選式待辦\n05:42 今天記住：逐項、縮排、終點\n\n想索取本集教材，請留言「Nick Ai Studio」。\n\n官方參考：\nhttps://docs.python.org/3/tutorial/controlflow.html#for-statements\nhttps://docs.python.org/3/tutorial/controlflow.html#the-range-function\nhttps://docs.python.org/3/library/functions.html#enumerate\n\n原創教學腳本與Mac上VS Code實際螢幕操作，經剪輯、放大與停格解說，含繁體中文字幕。本集教學旁白使用ElevenLabs的台灣國語女性AI配音，非真人錄音；品牌開場保留Nick Ai Studio設計，使用Grok生成畫面及AI配音，封面使用生成式AI。\n#Python #Python教學 #for迴圈 #程式設計 #NickAiStudio"
+  },
+  {
+    "編號": "c5Hf9vvK8kY",
+    "網址": "https://www.youtube.com/watch?v=c5Hf9vvK8kY",
+    "標題": "Python for 迴圈進階：掌握巢狀迴圈與圖形邏輯",
+    "頻道": "非本科系學程式找工作",
+    "長度秒": 594,
+    "上傳日": "2026-09-28T06:08:56-07:00",
+    "觀看數": 99,
+    "章節": [],
+    "說明": "筆記參考:\nhttps://hackmd.io/@uNCgoNPBQFSdmT6GZ6T1BQ/HkfLtYY_ze\n\n\n\n\n📘 Python 基礎與進階筆記本\n🧠 一行行帶你掌握語法、觀念到應用\n👉https://hackmd.io/@uNCgoNPBQFSdmT6GZ6T1BQ/HkNQOJBPkl\n🚀 學會快速打造 API，從資料模型到部署 \n📕 Python 網頁筆記本（FastAPI）\n👉 https://hackmd.io/@uNCgoNPBQFSdmT6GZ6T1BQ/Sy1KLQ5Wlg \n\n#linuxtutorial ,#linuxtips ,#linux  ,#linuxlearning  ,#linuxkernel #linuxnetwork  #linuxskills \n#linuxadministration #linux #shellscript  #shellscripting \n#redhat \n#Python教學 #FastAPI #API開發 #PythonWeb框架 #後端開發 #FastAPI教學 #Python後端\n\n#Python台灣 #FastAPI台灣 #台灣程式教學 #台灣Python"
+  },
+  {
+    "編號": "BXISL7P2ST0",
+    "網址": "https://www.youtube.com/watch?v=BXISL7P2ST0",
+    "標題": "for 迴圈怎麼一個一個拿？Python for 迴圈｜從 0 開始學 Python #10",
+    "頻道": "Coding Cookie",
+    "長度秒": 107,
+    "上傳日": "2026-10-19T17:59:36-07:00",
+    "觀看數": 40,
+    "章節": [
+      {
+        "標題": "程式卡：for 迴圈",
+        "起秒": 0
+      },
+      {
+        "標題": "跑起來：托盤和 nums",
+        "起秒": 18
+      },
+      {
+        "標題": "for 綁上第一格，印出 1",
+        "起秒": 27
+      },
+      {
+        "標題": "第二格、第三格",
+        "起秒": 46
+      },
+      {
+        "標題": "沒有下一格：迴圈停下來",
+        "起秒": 64
+      },
+      {
+        "標題": "整理",
+        "起秒": 85
+      }
+    ],
+    "說明": "從 0 開始學 Python 第 10 集：名牌一格一格往右換。\n\nfor n in nums 會從托盤的第一格開始，把名牌 n 綁在那一格上，再走進縮排的那幾行做一次；做完回到 for，名牌換到下一格，再做一次。\n托盤走完、沒有下一格，迴圈就停下來往下走。格子裡的值都沒有動，名牌 n 只是一格一格換過去，所以迴圈外面印出來的 n，是最後一格的 3。\n\n⏱ 章節\n0:00 程式卡：for 迴圈\n0:18 跑起來：托盤和 nums\n0:27 for 綁上第一格，印出 1\n0:46 第二格、第三格\n1:04 沒有下一格：迴圈停下來\n1:25 整理\n\n🧑‍💻 這集出現的程式\nnums = [1, 2, 3]\nfor n in nums:\n    print(n)\nprint(n)\n\n印出來是 1、2、3，最後再一個 3：縮排裡的跑了三次，外面那一行只跑一次。\n\n打開 Python 自己試試看：把 nums 換成 [5, 6]，把縮排裡的改成 print(n * 2)，會印出什麼？\n\n📚 系列：從 0 開始學 Python https://www.youtube.com/playlist?list=PLVvzCmhlhodY\n給完全沒寫過程式的人，一集一個概念，每集一分半。\n上一集：串列 list https://youtu.be/TbdLFK2UFR0\n下一集：range https://youtu.be/Ipr85j-Ck40\n\n#Python #程式入門 #CodingCookie"
+  },
+  {
+    "編號": "Ipr85j-Ck40",
+    "網址": "https://www.youtube.com/watch?v=Ipr85j-Ck40",
+    "標題": "range(4) 為什麼數不到 4？Python range｜從 0 開始學 Python #11",
+    "頻道": "Coding Cookie",
+    "長度秒": 121,
+    "上傳日": "2026-10-20T16:46:44-07:00",
+    "觀看數": 21,
+    "章節": [
+      {
+        "標題": "程式卡：for 和 range(4)",
+        "起秒": 0
+      },
+      {
+        "標題": "數數機交出 0",
+        "起秒": 18
+      },
+      {
+        "標題": "交出 1：數過的不會留下來",
+        "起秒": 47
+      },
+      {
+        "標題": "交出 2、3",
+        "起秒": 65
+      },
+      {
+        "標題": "數到 4 就停",
+        "起秒": 84
+      },
+      {
+        "標題": "整理",
+        "起秒": 97
+      }
+    ],
+    "說明": "從 0 開始學 Python 第 11 集：數到 4 之前就停的數數機。\n\nrange(4) 是一台數數機：括號裡的 4 是它要數到的地方，一根隔板記著它數到哪裡。for 每回來拿一次，它就給出下一個數字，從 0 開始。\n數過的數字不會留下來，跟上一集的托盤不一樣。數到 4 就停，4 不會給出去：所以 range(4) 是 0、1、2、3，迴圈剛好跑四次。要重複做幾次，括號裡就寫幾。\n\n⏱ 章節\n0:00 程式卡：for 和 range(4)\n0:18 數數機交出 0\n0:47 交出 1：數過的不會留下來\n1:05 交出 2、3\n1:24 數到 4 就停\n1:37 整理\n\n🧑‍💻 這集出現的程式\nfor i in range(4):\n    print(i)\n\n印出 0、1、2、3，一共四行。\n\n打開 Python 自己試試看：for i in range(3): 底下縮排寫 print('hi')，會印出幾次 hi？\n\n📚 系列：從 0 開始學 Python https://www.youtube.com/playlist?list=PLVvzCmhlhodY\n給完全沒寫過程式的人，一集一個概念，每集一分半。\n上一集：for 迴圈 https://youtu.be/BXISL7P2ST0\n下一集：while 迴圈 https://youtu.be/8pf8lF7tl8Y\n\n#Python #程式入門 #CodingCookie"
+  },
+  {
+    "編號": "4KkK-8CrEz4",
+    "網址": "https://www.youtube.com/watch?v=4KkK-8CrEz4",
+    "標題": "【python】for 迴圈",
+    "頻道": "GrandmaCan -我阿嬤都會",
+    "長度秒": 709,
+    "上傳日": "2021-03-05T17:35:02-08:00",
+    "觀看數": 15850,
+    "章節": [],
+    "說明": null
+  },
+  {
+    "編號": "wCfiGqPiAF8",
+    "網址": "https://www.youtube.com/watch?v=wCfiGqPiAF8",
+    "標題": "Python: For Loop 迴圈介紹｜python教學【入門系列】｜ ★威廉告訴你★",
+    "頻道": "威廉告訴你 William Says 「教學平台」",
+    "長度秒": 259,
+    "上傳日": "2021-05-29T04:00:31-07:00",
+    "觀看數": 545,
+    "章節": [],
+    "說明": "▼迴圈介紹▼\n【For Loop】\n\n✍🏻 \n✍🏻\n\n教學對象 ► 欲融入python世界的學習者\n教學方式 ► 手把手帶著你長大，不讓你錯過重要的細節\n\n🔍️ python的教學系列請點下面連結或到頻道的播放清單去找尋更多教學影片\nhttps://www.youtube.com/playlist?list=PLHaawPJwrktyrDxhkeIWasM8bq6SgRTAQ\n\n\n#PythonForLoop #程式設計教學 #python教學"
+  },
+  {
+    "編號": "KhnuW1EcwtQ",
+    "網址": "https://www.youtube.com/watch?v=KhnuW1EcwtQ",
+    "標題": "2026 一上Python 選修#6  迴圈結構",
+    "頻道": "Letranger Yen",
+    "長度秒": 2014,
+    "上傳日": "2026-12-06T23:47:34-08:00",
+    "觀看數": 4,
+    "章節": [],
+    "說明": "📂 播放清單「2026高一Python選修#A」：https://www.youtube.com/playlist?list=PLGdQObSaMTHY"
+  },
+  {
+    "編號": "eYHdsGB7lmw",
+    "網址": "https://www.youtube.com/watch?v=eYHdsGB7lmw",
+    "標題": "2025090712 range()和for迴圈",
+    "頻道": "Henry",
+    "長度秒": 1136,
+    "上傳日": "2025-09-07T00:10:06-07:00",
+    "觀看數": 27,
+    "章節": [],
+    "說明": "全國勞工總會, Python, 入門, if判斷式、for迴圈, 2025.09.07"
+  }
+]

@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>第一次推薦清單｜Python for 迴圈與 range()</title>
+<style>
+  :root { --墨:#1c2126; --灰:#5b6570; --線:#dcdfe4; --底:#f7f8f9; --藍:#14539a; --綠:#1a7f37; --橘:#a8460a; }
+  * { box-sizing:border-box; }
+  body { margin:0; padding:0 20px 64px; font:17px/1.75 "Noto Sans TC","Microsoft JhengHei",system-ui,sans-serif; color:var(--墨); background:#fff; }
+  main { max-width: 820px; margin:0 auto; }
+  header { padding:34px 0 18px; border-bottom:3px solid var(--墨); }
+  h1 { font-size:26px; margin:0 0 8px; line-height:1.35; }
+  .副 { color:var(--灰); margin:0; font-size:15px; }
+  h2 { font-size:20px; margin:38px 0 12px; padding-bottom:6px; border-bottom:1px solid var(--線); }
+  p { margin:10px 0; }
+  .卡 { border:1px solid var(--線); border-radius:12px; padding:18px 20px; margin:16px 0; }
+  .卡.主 { border-left:6px solid var(--藍); }
+  .卡 h3 { margin:0 0 4px; font-size:18px; line-height:1.45; }
+  .序 { display:inline-flex; align-items:center; justify-content:center; width:30px; height:30px; border-radius:50%; background:var(--藍); color:#fff; font-size:15px; font-weight:700; margin-right:8px; vertical-align:2px; }
+  .標籤 { display:inline-block; font-size:13px; padding:1px 9px; border-radius:999px; background:var(--底); border:1px solid var(--線); color:var(--灰); margin:6px 6px 0 0; }
+  .標籤.綠 { background:#e9f6ed; border-color:#b7e0c3; color:var(--綠); }
+  .標籤.橘 { background:#fdf1e7; border-color:#f0cfb2; color:var(--橘); }
+  dl { margin:10px 0 0; }
+  dt { font-size:14px; font-weight:700; color:var(--灰); margin-top:12px; }
+  dd { margin:3px 0 0; }
+  a { color:var(--藍); word-break:break-all; }
+  .需求 { background:var(--底); border-radius:12px; padding:18px 20px; }
+  .需求 p:first-child { margin-top:0; }
+  ol.路線, ol.檢查 { margin:8px 0 0; padding-left:24px; }
+  ol.路線 li, ol.檢查 li { margin:7px 0; }
+  table { width:100%; border-collapse:collapse; font-size:15px; margin-top:10px; }
+  th, td { border-bottom:1px solid var(--線); padding:8px; text-align:left; vertical-align:top; }
+  th { background:var(--底); font-size:13px; color:var(--灰); white-space:nowrap; }
+  .小 { font-size:14px; color:var(--灰); }
+  .收尾 { border:2px solid var(--墨); border-radius:12px; padding:18px 20px; margin-top:18px; }
+  .收尾 b { font-size:18px; }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>Python 的 for 迴圈怎麼寫、range() 怎麼配</h1>
+    <p class="副">第一次推薦清單｜共 4 支影片｜2026-12-14｜已由你放行</p>
+  </header>
+
+  <h2>你的需求（搜尋之前就寫死的那張條件單）</h2>
+  <div class="需求">
+    <p><b>要學會：</b>不看影片，自己寫得出「1 加到 10」的迴圈，並說得出 range(1, 11) 為什麼不含 11。</p>
+    <p><b>卡住的地方：</b>搜尋結果的標題幾乎都叫「Python 入門」，點進去才發現 for 迴圈只花兩分鐘帶過，看完還是寫不出來。</p>
+    <p><b>這次的取捨：</b>先顧「完全新手自己跟著做一次」的影片；不看賣課導流、只看考點的速成、純演講不示範、超過 1 小時的整套課程。長度 8 到 40 分鐘、5 年內上傳、中文發音或中文字幕。5 筆以內，寧可少也不要湊。</p>
+  </div>
+
+  <h2>建議的看片順序（總共約 25 分鐘，不用四支都看完）</h2>
+  <div class="卡">
+    <ol class="路線">
+      <li><b>第 1 支的 0:19 到 3:41</b>（約 3 分半）：for 寫法、range 三種寫法、累加一次看完，邊看邊在電腦上打一次。</li>
+      <li><b>第 2 支的 1:24 到 3:24</b>（2 分鐘）：確認 range(1, 8) 為什麼停在 7，這是你卡住的那一點。</li>
+      <li><b>卡住時才看第 3 支的 4:19 開始</b>：同一件事用「執行次數」再講一次，講得最慢最細。</li>
+      <li><b>想先看「寫完跑起來長什麼樣」，看第 4 支的 0:50 到 5:14</b>：在 VS Code 裡實際打給你看。</li>
+    </ol>
+    <p class="小">四支都在教同一件事，差在講法與深度。先看 1 號就夠，其他三支是備援，不是作業。</p>
+  </div>
+
+  <h2>4 支推薦</h2>
+
+  <div class="卡 主">
+    <h3><span class="序">1</span>for 迴圈、range、巢狀迴圈：九九乘法表｜Python 零基礎完整教學 第 8 章</h3>
+    <span class="標籤 綠">建議先看這支</span><span class="標籤">Coding Cookie</span><span class="標籤">11:19</span><span class="標籤">2026-11-27</span><span class="標籤">19 次觀看</span>
+    <dl>
+      <dt>為什麼是它</dt>
+      <dd>for 寫法、range 三種寫法、累加全在前 3 分 41 秒，剛好是你要的三件事。說明裡直接寫「range(開始, 結尾, 間隔) 不包含結尾」，就是你要搞懂的那一點。後面有九九乘法表、印三角形可以跟著打。</dd>
+      <dt>看哪裡</dt>
+      <dd>0:19 for 迴圈、1:30 range 的三種寫法、2:45 累加在迴圈裡還是迴圈外（這一段最常寫錯）、8:26 實作九九乘法表。</dd>
+      <dt>要注意</dt>
+      <dd>後半的巢狀迴圈、印三角形超出這次的範圍，看到 4 分鐘就可以先停。不用額外裝東西，有 Python 跟 VS Code 就能跟。</dd>
+      <dt>連結</dt>
+      <dd><a href="https://www.youtube.com/watch?v=PEtkXmHiKVc" target="_blank" rel="noopener">https://www.youtube.com/watch?v=PEtkXmHiKVc</a></dd>
+    </dl>
+  </div>
+
+  <div class="卡 主">
+    <h3><span class="序">2</span>Python for 迴圈教學：range(1, 8) 會數到 8 嗎？</h3>
+    <span class="標籤">不會寫程式 plusForm</span><span class="標籤">16:07</span><span class="標籤">2026-12-02</span><span class="標籤">27 次觀看</span>
+    <dl>
+      <dt>為什麼是它</dt>
+      <dd>整支影片就在處理「range 的終點算不算」這個誤解，還用一週七天的花費練累加、算超過預算的天數、自己寫找最大值，每一題都先猜再看。</dd>
+      <dt>看哪裡</dt>
+      <dd>1:24 range(1, 10, 3) 印出什麼、3:24 一週七天的花費（累加、計數、找最大值）、11:51 先寫答案再驗收預算表。</dd>
+      <dt>要注意</dt>
+      <dd>想跟著做作業，要先用它的課程資料夾（git pull、uv run），只看片不用。上傳 12 天只有 27 次觀看，內容還沒什麼人驗證過，這是它最大的不確定。</dd>
+      <dt>連結</dt>
+      <dd><a href="https://www.youtube.com/watch?v=EQB36AjSCDk" target="_blank" rel="noopener">https://www.youtube.com/watch?v=EQB36AjSCDk</a></dd>
+    </dl>
+  </div>
+
+  <div class="卡 主">
+    <h3><span class="序">3</span>Python 入門教學 - for loop 迴圈【Py嬸的異想世界#8-1】</h3>
+    <span class="標籤">ccClub</span><span class="標籤">30:09</span><span class="標籤">2021-12-20</span><span class="標籤">10,384 次觀看</span>
+    <dl>
+      <dt>為什麼是它</dt>
+      <dd>range 的用法用「執行次數」從 4:19 一路講到 21:08，是四支裡最細的；觀看數最高，被最多人用過，卡住時查得到別人的筆記。</dd>
+      <dt>看哪裡</dt>
+      <dd>2:13 如何用 for 迴圈、4:19 以執行次數執行（range 的主場）、29:46 重點整理。</dd>
+      <dt>要注意</dt>
+      <dd>30 分鐘最長，不要從頭看到尾，挑 4:19 那一段就好。2021 年底上傳，畫面比前兩支舊。</dd>
+      <dt>連結</dt>
+      <dd><a href="https://www.youtube.com/watch?v=hF7_UirKnvo" target="_blank" rel="noopener">https://www.youtube.com/watch?v=hF7_UirKnvo</a></dd>
+    </dl>
+  </div>
+
+  <div class="卡 主">
+    <h3><span class="序">4</span>Python 入門 EP6 - For 迴圈, While 迴圈怎麼用？</h3>
+    <span class="標籤 橘">放行時標記：要點開確認</span><span class="標籤">Re:code - 從零開始摳</span><span class="標籤">16:42</span><span class="標籤">2023-01-26</span><span class="標籤">3,005 次觀看</span>
+    <dl>
+      <dt>為什麼是它</dt>
+      <dd>for 與 range 都有獨立章節，在 VS Code 裡實際打字、實際跑，看得到「寫完按下去會印出什麼」，對新手建立畫面有幫助。</dd>
+      <dt>看哪裡</dt>
+      <dd>0:50 For 迴圈、3:50 Range 幫你計數、7:03 應用：實際例子。</dd>
+      <dt>要注意</dt>
+      <dd>range 只有 1 分 24 秒，比前三支薄；後面 zip、enumerate、程式複雜度 O(n) 都偏進階，看到 5:14 就可以停。</dd>
+      <dt>連結</dt>
+      <dd><a href="https://www.youtube.com/watch?v=QEjfneKMM7E" target="_blank" rel="noopener">https://www.youtube.com/watch?v=QEjfneKMM7E</a></dd>
+    </dl>
+  </div>
+
+  <h2>怎麼知道這次真的學會了</h2>
+  <div class="卡">
+    <ol class="檢查">
+      <li>不看影片，打得出下面這段，而且說得出它為什麼加總到 55。
+        <pre style="background:var(--底);padding:12px 14px;border-radius:8px;overflow:auto;font-size:15px;line-height:1.6;">total = 0
+for i in range(1, 11):
+    total = total + i
+print(total)</pre>
+      </li>
+      <li>說得出 range(1, 11) 為什麼不含 11，以及要含 11 要怎麼改。</li>
+      <li>把 range(11) 跟 range(1, 11) 各印一次，說得出差在哪裡。</li>
+    </ol>
+  </div>
+
+  <h2>這份清單是怎麼篩的</h2>
+  <p>4 組關鍵字搜尋 → 去重 40 支 → 抓了 21 支的標題、頻道、長度、上傳日、觀看數、說明與章節 → 留下 4 支。砍掉的 17 支：10 支不到 8 分鐘、2 支超過 5 年、2 支內容不是 for 與 range 的基礎、3 支說明太空判斷不到內容。</p>
+  <table>
+    <tr><th>檢查項目</th><th>結果</th></tr>
+    <tr><td>筆數有沒有超過 5</td><td>4 筆，沒有超過</td></tr>
+    <tr><td>每筆有沒有對應需求的理由</td><td>都有，並附章節時間戳</td></tr>
+    <tr><td>搜尋前有沒有經過你確認</td><td>有，2026-12-14 00:59 你選了「1. Python 的 for 迴圈」</td></tr>
+    <tr><td>放行前有沒有經過你點頭</td><td>有，2026-12-14 01:11 你選了「可以，照這 4 支交出清單」</td></tr>
+    <tr><td>有沒有標題黨（標題寫了、內容沒有）</td><td>4 支的章節或說明都真的有 for 與 range 段落</td></tr>
+    <tr><td>有沒有硬湊到 5 筆</td><td>沒有，差一點的 2 支留在紀錄裡，沒有混進來</td></tr>
+  </table>
+  <p class="小">逐支比對紀錄（含 17 支被砍的原因）：資料/比對紀錄-第一次.md。條件單：資料/搜尋條件單-第一次.md。放行單：成品/第一次放行單.html。</p>
+
+  <h2>還有一層沒驗到，先講清楚</h2>
+  <p>這 4 支的「內容對不對」是用標題、說明與章節時間戳判斷的，<b>我沒有看過影片畫面本身</b>。所以「點進去真的講得清楚嗎」這件事，要你實際看了才知道。看完告訴我哪一支真的幫到你、哪一支點進去發現不對，這兩件事會直接改下一次的搜尋條件。</p>
+
+  <div class="收尾">
+    <p><b>下一步在你自己手上。</b>照上面的順序看 1 號的 0:19 到 3:41，然後把「1 加到 10」那段打一次。打得出來，這次就達標；打不出來，跟我說卡在哪一行，我針對那一行再找。</p>
+  </div>
+</main>
+</body>
+</html>
